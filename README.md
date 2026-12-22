@@ -4,7 +4,7 @@
 1. Unzip this folder somewhere you will keep it.
 2. Open chrome://extensions (or edge://extensions).
 3. Turn on Developer mode.
-4. Click "Load unpacked" and choose the repo-status folder.
+4. Click "Load unpacked" and choose the folder that contains manifest.json.
 
 ## Set a repository's status
 On the repo's main page, click the gear next to "About", add one topic, and save:

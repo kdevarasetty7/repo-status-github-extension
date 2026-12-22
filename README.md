@@ -1,43 +1,60 @@
-# Repo Status Badge
+<p align="center">
+  <img src="icons/icon128.png" alt="" width="96">
+</p>
 
-## Install (Chrome or Edge)
-1. Unzip this folder somewhere you will keep it.
-2. Open chrome://extensions (or edge://extensions).
-3. Turn on Developer mode.
-4. Click "Load unpacked" and choose the folder that contains manifest.json.
+<h1 align="center">Repo Status Badge</h1>
 
-## Set a repository's status
-On the repo's main page, click the gear next to "About", add one topic, and save:
+<p align="center">
+  See at a glance whether a GitHub repository is started, in testing, completed or finalised.
+</p>
 
-| Topic            | Badge      |
-|------------------|------------|
-| status-started   | Started    |
-| status-testing   | In testing |
-| status-completed | Completed  |
-| status-finalised | Finalised  |
+---
 
-When the status changes, remove the old topic and add the new one, then reload the page.
+## Features
+- Coloured status badge beside the repository name
+- Works on the front page and on sub-pages such as Issues
+- Status is set with an ordinary GitHub topic
+- No account, token or server needed
 
-## How it works
-The extension reads the repository's topics from GitHub's own pages and draws a
-coloured badge beside the repository name (or in the bottom-right corner if it
-cannot find the name). If a repository has several status topics, the most
-advanced one is shown.
+## Statuses
+| Topic              | Badge      | Colour | Meaning                      |
+|--------------------|------------|--------|------------------------------|
+| `status-started`   | Started    | Blue   | Work has begun               |
+| `status-testing`   | In testing | Amber  | Built and being tested       |
+| `status-completed` | Completed  | Green  | Planned work is done         |
+| `status-finalised` | Finalised  | Purple | Released, no changes planned |
 
-## Files
-| File          | Purpose                                  |
-|---------------|------------------------------------------|
-| manifest.json | Tells the browser what to load and where |
-| content.js    | Finds the status and draws the badge     |
-| badge.css     | Badge appearance                         |
-| icons/        | Extension icons                          |
-| CHANGELOG.md  | Version history                          |
+## Installation (Chrome or Edge)
+1. On this page, click **Code > Download ZIP** and unzip it.
+2. Open `chrome://extensions` or `edge://extensions`.
+3. Turn on **Developer mode**.
+4. Click **Load unpacked** and choose the folder that contains `manifest.json`.
+
+## Usage
+1. Open your repository's main page.
+2. Click the gear next to **About**.
+3. Add one status topic and save.
+4. Reload the page.
+
+When the status changes, remove the old topic and add the new one. If a
+repository has several status topics, the most advanced one is shown.
+
+## Project structure
+| File            | Purpose                                  |
+|-----------------|------------------------------------------|
+| `manifest.json` | Tells the browser what to load and where |
+| `content.js`    | Finds the status and draws the badge     |
+| `badge.css`     | Badge appearance                         |
+| `icons/`        | Extension icons                          |
+| `CHANGELOG.md`  | Version history                          |
 
 ## Privacy
-No accounts, tokens or tracking. It only makes requests to github.com.
+No tracking and no stored data. The extension only makes requests to github.com.
 
 ## Troubleshooting
-- **No badge:** check the topic is spelled exactly as above, then reload the page.
-- **Changed the code:** click the reload icon on the extension's card, then refresh GitHub.
-- **Who can see it:** only people who have installed the extension see the badge.
-  The topic itself is visible to anyone who can see the repository.
+- **No badge:** check the topic's spelling, then reload the page.
+- **Changed the code:** reload the extension on the extensions page, then refresh GitHub.
+- **Others can't see the badge:** they need to install the extension too.
+
+## Contributing
+Ideas and fixes are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -25,6 +25,7 @@
   <a href="#-installation">Installation</a> ·
   <a href="#-usage">Usage</a> ·
   <a href="#-troubleshooting">Troubleshooting</a> ·
+  <a href="#%EF%B8%8F-roadmap">Roadmap</a> ·
   <a href="#-contributing">Contributing</a>
 </p>
 
@@ -77,6 +78,14 @@ No tracking and no stored data. The extension only makes requests to github.com.
 - **No badge:** check the topic's spelling, then reload the page.
 - **Changed the code:** reload the extension on the extensions page, then refresh GitHub.
 - **Others can't see the badge:** they need to install the extension too.
+
+## 🗺️ Roadmap
+| Plan                     | Status    |
+|--------------------------|-----------|
+| Chrome and Edge          | Available |
+| Firefox                  | Planned   |
+| More browsers            | Planned   |
+| More browser extensions  | Planned   |
 
 ## 🤝 Contributing
 Ideas and fixes are welcome. See the [contributing guide](contributing.md).
